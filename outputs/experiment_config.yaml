@@ -1,0 +1,53 @@
+dataset:
+  path: C:\Users\kshah\Downloads\archive
+  image_dir: C:\Users\kshah\Downloads\archive\colored_images
+  labels_file: C:\Users\kshah\Downloads\archive\train.csv
+  image_size: 224
+  num_classes: 5
+  normalization:
+    mean:
+    - 0.485
+    - 0.456
+    - 0.406
+    std:
+    - 0.229
+    - 0.224
+    - 0.225
+split:
+  train: 0.7
+  validation: 0.15
+  test: 0.15
+  random_seed: 42
+training:
+  batch_size: 32
+  epochs: 30
+  optimizer: AdamW
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  scheduler: ReduceLROnPlateau
+  scheduler_params:
+    mode: max
+    factor: 0.5
+    patience: 2
+  early_stopping_patience: 5
+  random_seed: 42
+class_imbalance:
+  method: Weighted Cross Entropy
+  class_weights:
+  - 0.39320001006126404
+  - 2.069499969482422
+  - 0.7562999725341797
+  - 3.8945000171661377
+  - 2.536400079727173
+model:
+  primary: efficientnet_b0
+  baseline: resnet18
+  pretrained: true
+  dropout_rate: 0.3
+environment:
+  device: CPU
+  pytorch_version: !!python/object/new:torch.torch_version.TorchVersion
+  - 2.9.1+cpu
+  torchvision_version: 0.24.1+cpu
+  cuda_available: false
+  cuda_version: null

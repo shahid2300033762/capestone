@@ -1,0 +1,42 @@
+dataset:
+  path: "C:/Users/kshah/Downloads/archive"
+  image_dir: "colored_images"
+  labels_file: "train.csv"
+  image_size: 288
+  use_ben_graham: true
+  num_classes: 5
+  class_names:
+    0: "No DR"
+    1: "Mild"
+    2: "Moderate"
+    3: "Severe"
+    4: "Proliferative DR"
+
+split:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+  seed: 42
+
+training:
+  batch_size: 32
+  epochs: 8
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  patience: 4
+  seed: 42
+
+model:
+  primary: "efficientnet_b0"
+  baseline: "resnet18"
+  pretrained: true
+  dropout_rate: 0.3
+
+output_dirs:
+  data_splits: "data/splits"
+  models: "models"
+  outputs: "outputs"
+  eda: "outputs/eda"
+  plots: "outputs/plots"
+  gradcam: "outputs/gradcam"
+

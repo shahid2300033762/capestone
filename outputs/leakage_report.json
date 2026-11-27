@@ -1,0 +1,21 @@
+{
+    "status": "NO_LEAKAGE",
+    "summary_message": "No cross-split image-content duplicates detected",
+    "id_leakage": {
+        "train_val_overlap_count": 0,
+        "train_test_overlap_count": 0,
+        "val_test_overlap_count": 0,
+        "total_id_overlaps": 0
+    },
+    "content_hash_leakage": {
+        "train_val_hash_overlap_count": 0,
+        "train_test_hash_overlap_count": 0,
+        "val_test_hash_overlap_count": 0,
+        "total_hash_overlaps": 0
+    },
+    "split_counts": {
+        "train_samples": 2473,
+        "validation_samples": 530,
+        "test_samples": 531
+    }
+}

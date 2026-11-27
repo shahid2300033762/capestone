@@ -1,0 +1,158 @@
+[
+    {
+        "timestamp": "2026-11-26 03:55:27",
+        "filename": "6baafa56895c.png",
+        "predicted_class": "Severe",
+        "confidence": "35.64%"
+    },
+    {
+        "timestamp": "2026-11-25 18:59:49",
+        "filename": "110287ip2.jpg",
+        "predicted_class": "Severe",
+        "confidence": "48.73%"
+    },
+    {
+        "timestamp": "2026-11-25 18:57:11",
+        "filename": "110287ip2.jpg",
+        "predicted_class": "Severe",
+        "confidence": "48.73%"
+    },
+    {
+        "timestamp": "2026-11-25 18:57:03",
+        "filename": "25046-retinal-imaging.jpg",
+        "predicted_class": "No DR",
+        "confidence": "60.32%"
+    },
+    {
+        "timestamp": "2026-11-25 18:35:32",
+        "filename": "images (1).jpeg",
+        "predicted_class": "Proliferative DR",
+        "confidence": "34.27%"
+    },
+    {
+        "timestamp": "2026-11-25 18:34:48",
+        "filename": "images (1).jpeg",
+        "predicted_class": "Proliferative DR",
+        "confidence": "34.27%"
+    },
+    {
+        "timestamp": "2026-11-25 18:25:02",
+        "filename": "110287ip2.jpg",
+        "predicted_class": "Severe",
+        "confidence": "48.73%"
+    },
+    {
+        "timestamp": "2026-11-25 18:24:28",
+        "filename": "25046-retinal-imaging.jpg",
+        "predicted_class": "No DR",
+        "confidence": "60.32%"
+    },
+    {
+        "timestamp": "2026-11-25 18:23:35",
+        "filename": "6ea07d19b4ce.png",
+        "predicted_class": "Moderate",
+        "confidence": "26.54%"
+    },
+    {
+        "timestamp": "2026-11-25 18:23:26",
+        "filename": "f6f7dba7104d.png",
+        "predicted_class": "Proliferative DR",
+        "confidence": "32.70%"
+    },
+    {
+        "timestamp": "2026-11-25 18:22:11",
+        "filename": "65c958379680.png",
+        "predicted_class": "Proliferative DR",
+        "confidence": "31.47%"
+    },
+    {
+        "timestamp": "2026-11-25 18:22:01",
+        "filename": "87774aafe068.png",
+        "predicted_class": "Proliferative DR",
+        "confidence": "31.49%"
+    },
+    {
+        "timestamp": "2026-11-25 18:21:44",
+        "filename": "af3b0115aad1.png",
+        "predicted_class": "Proliferative DR",
+        "confidence": "36.40%"
+    },
+    {
+        "timestamp": "2026-11-25 18:21:35",
+        "filename": "9bafbbd152d2.png",
+        "predicted_class": "Severe",
+        "confidence": "40.02%"
+    },
+    {
+        "timestamp": "2026-11-25 18:21:27",
+        "filename": "5f13e8a07344.png",
+        "predicted_class": "Severe",
+        "confidence": "33.02%"
+    },
+    {
+        "timestamp": "2026-11-25 18:21:18",
+        "filename": "5b3e7197ac1c.png",
+        "predicted_class": "Severe",
+        "confidence": "35.48%"
+    },
+    {
+        "timestamp": "2026-11-25 18:17:29",
+        "filename": "110287ip2.jpg",
+        "predicted_class": "Severe",
+        "confidence": "48.73%"
+    },
+    {
+        "timestamp": "2026-11-25 18:14:49",
+        "filename": "25046-retinal-imaging.jpg",
+        "predicted_class": "No DR",
+        "confidence": "60.32%"
+    },
+    {
+        "timestamp": "2026-11-25 18:14:39",
+        "filename": "25046-retinal-imaging.jpg",
+        "predicted_class": "No DR",
+        "confidence": "60.32%"
+    },
+    {
+        "timestamp": "2026-11-25 18:13:33",
+        "filename": "25046-retinal-imaging.jpg",
+        "predicted_class": "No DR",
+        "confidence": "60.32%"
+    },
+    {
+        "timestamp": "2026-09-23 10:56:47",
+        "filename": "11iiSHjku5KLPi5iTUbdj1KlCZrG8XwwPCMVbhai06PpbtU15-H9l3SlXAW98CfzjCyLwri6qs_PeQ5U8rIYYBHpyOv7u9J2h4S1T6z2Vm0m5OR6_OtdMamgrrgzG5u_cMPX4aiRC6gGjcSr_K3MY1fcjPxDQAt-nqqWlMaq3F2Ypm7Fln5zEBtUfbtfXGSq.jpeg",
+        "predicted_class": "Mild",
+        "confidence": "23.54%"
+    },
+    {
+        "timestamp": "2026-09-23 09:12:43",
+        "filename": "ChatGPT Image Sep 7, 2026, 01_04_31 AM.png",
+        "predicted_class": "Severe",
+        "confidence": "29.54%"
+    },
+    {
+        "timestamp": "2026-09-23 09:12:29",
+        "filename": "11iiSHjku5KLPi5iTUbdj1KlCZrG8XwwPCMVbhai06PpbtU15-H9l3SlXAW98CfzjCyLwri6qs_PeQ5U8rIYYBHpyOv7u9J2h4S1T6z2Vm0m5OR6_OtdMamgrrgzG5u_cMPX4aiRC6gGjcSr_K3MY1fcjPxDQAt-nqqWlMaq3F2Ypm7Fln5zEBtUfbtfXGSq.jpeg",
+        "predicted_class": "Mild",
+        "confidence": "23.54%"
+    },
+    {
+        "timestamp": "2026-09-23 09:07:46",
+        "filename": "11iiSHjku5KLPi5iTUbdj1KlCZrG8XwwPCMVbhai06PpbtU15-H9l3SlXAW98CfzjCyLwri6qs_PeQ5U8rIYYBHpyOv7u9J2h4S1T6z2Vm0m5OR6_OtdMamgrrgzG5u_cMPX4aiRC6gGjcSr_K3MY1fcjPxDQAt-nqqWlMaq3F2Ypm7Fln5zEBtUfbtfXGSq.jpeg",
+        "predicted_class": "Mild",
+        "confidence": "23.54%"
+    },
+    {
+        "timestamp": "2026-09-23 08:40:55",
+        "filename": "ChatGPT Image Sep 7, 2026, 01_03_52 AM.png",
+        "predicted_class": "Proliferative DR",
+        "confidence": "30.04%"
+    },
+    {
+        "timestamp": "2026-09-23 00:37:35",
+        "filename": "11iiSHjku5KLPi5iTUbdj1KlCZrG8XwwPCMVbhai06PpbtU15-H9l3SlXAW98CfzjCyLwri6qs_PeQ5U8rIYYBHpyOv7u9J2h4S1T6z2Vm0m5OR6_OtdMamgrrgzG5u_cMPX4aiRC6gGjcSr_K3MY1fcjPxDQAt-nqqWlMaq3F2Ypm7Fln5zEBtUfbtfXGSq.jpeg",
+        "predicted_class": "Moderate",
+        "confidence": "33.82%"
+    }
+]

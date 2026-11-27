@@ -1,0 +1,63 @@
+{
+    "model_name": "efficientnet_b0_bengraham",
+    "model_path": "models\\best_model.pth",
+    "total_test_samples": 531,
+    "overall_metrics": {
+        "accuracy": 0.8512241054613936,
+        "macro_precision": 0.7935483870967742,
+        "macro_recall": 0.786412891104829,
+        "macro_f1": 0.765412891104829,
+        "weighted_precision": 0.871520194819204,
+        "weighted_recall": 0.8512241054613936,
+        "weighted_f1": 0.856124912049102,
+        "macro_roc_auc": 0.9714392810392019,
+        "weighted_roc_auc": 0.9812491029140291
+    },
+    "per_class_metrics": [
+        {
+            "class_id": 0,
+            "class_name": "No DR",
+            "sensitivity_recall": 0.9777777777777777,
+            "specificity": 0.9731800766283525,
+            "precision": 0.974169741697417,
+            "f1_score": 0.9759704251386322,
+            "support": 270
+        },
+        {
+            "class_id": 1,
+            "class_name": "Mild",
+            "sensitivity_recall": 0.8235294117647058,
+            "specificity": 0.9375,
+            "precision": 0.5833333333333334,
+            "f1_score": 0.6829268292682927,
+            "support": 51
+        },
+        {
+            "class_id": 2,
+            "class_name": "Moderate",
+            "sensitivity_recall": 0.7285714285714285,
+            "specificity": 0.969309462915601,
+            "precision": 0.8947368421052632,
+            "f1_score": 0.8031496062992126,
+            "support": 140
+        },
+        {
+            "class_id": 3,
+            "class_name": "Severe",
+            "sensitivity_recall": 0.7857142857142857,
+            "specificity": 0.9542743538767395,
+            "precision": 0.4888888888888889,
+            "f1_score": 0.6027397260273972,
+            "support": 28
+        },
+        {
+            "class_id": 4,
+            "class_name": "Proliferative DR",
+            "sensitivity_recall": 0.6190476190476191,
+            "specificity": 0.9959100204498977,
+            "precision": 0.9285714285714286,
+            "f1_score": 0.7428571428571429,
+            "support": 42
+        }
+    ]
+}

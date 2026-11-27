@@ -1,0 +1,63 @@
+{
+    "model_name": "resnet18",
+    "model_path": "models/baseline_resnet18.pth",
+    "total_test_samples": 531,
+    "overall_metrics": {
+        "accuracy": 0.7645951035781544,
+        "macro_precision": 0.6513900926700871,
+        "macro_recall": 0.6564923747276689,
+        "macro_f1": 0.6212240185416237,
+        "weighted_precision": 0.8038562035583937,
+        "weighted_recall": 0.7645951035781544,
+        "weighted_f1": 0.7658140430800101,
+        "macro_roc_auc": 0.9314239045356935,
+        "weighted_roc_auc": 0.9528778971728556
+    },
+    "per_class_metrics": [
+        {
+            "class_id": 0,
+            "class_name": "No DR",
+            "sensitivity_recall": 0.9814814814814815,
+            "specificity": 0.9386973180076629,
+            "precision": 0.9430604982206405,
+            "f1_score": 0.9618874773139745,
+            "support": 270
+        },
+        {
+            "class_id": 1,
+            "class_name": "Mild",
+            "sensitivity_recall": 0.45098039215686275,
+            "specificity": 0.9875,
+            "precision": 0.7931034482758621,
+            "f1_score": 0.5750000000000001,
+            "support": 51
+        },
+        {
+            "class_id": 2,
+            "class_name": "Moderate",
+            "sensitivity_recall": 0.4928571428571429,
+            "specificity": 0.9411764705882353,
+            "precision": 0.75,
+            "f1_score": 0.5948275862068966,
+            "support": 140
+        },
+        {
+            "class_id": 3,
+            "class_name": "Severe",
+            "sensitivity_recall": 0.5714285714285714,
+            "specificity": 0.952286282306163,
+            "precision": 0.4,
+            "f1_score": 0.47058823529411764,
+            "support": 28
+        },
+        {
+            "class_id": 4,
+            "class_name": "Proliferative DR",
+            "sensitivity_recall": 0.7857142857142857,
+            "specificity": 0.885480572597137,
+            "precision": 0.3707865168539326,
+            "f1_score": 0.5038167938931297,
+            "support": 42
+        }
+    ]
+}

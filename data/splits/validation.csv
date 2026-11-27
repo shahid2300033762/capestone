@@ -1,0 +1,531 @@
+image_id,image_path,diagnosis,class_name
+537e50fdf22e,C:\Users\kshah\Downloads\archive\colored_images\Severe\537e50fdf22e.png,3,Severe
+1d3e9b939732,C:\Users\kshah\Downloads\archive\colored_images\No_DR\1d3e9b939732.png,0,No DR
+a08a0133754a,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a08a0133754a.png,0,No DR
+53ddae6a619e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\53ddae6a619e.png,0,No DR
+1df0a4c23c95,C:\Users\kshah\Downloads\archive\colored_images\No_DR\1df0a4c23c95.png,0,No DR
+f460608cf4cc,C:\Users\kshah\Downloads\archive\colored_images\Moderate\f460608cf4cc.png,2,Moderate
+5f51192841f7,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5f51192841f7.png,0,No DR
+bc7bf19b84e3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\bc7bf19b84e3.png,0,No DR
+a125377fb985,C:\Users\kshah\Downloads\archive\colored_images\Moderate\a125377fb985.png,2,Moderate
+064af6592ba6,C:\Users\kshah\Downloads\archive\colored_images\Moderate\064af6592ba6.png,2,Moderate
+60edda7b4871,C:\Users\kshah\Downloads\archive\colored_images\No_DR\60edda7b4871.png,0,No DR
+4e6071b73120,C:\Users\kshah\Downloads\archive\colored_images\Mild\4e6071b73120.png,1,Mild
+e13412678eff,C:\Users\kshah\Downloads\archive\colored_images\Severe\e13412678eff.png,3,Severe
+272d9c043c81,C:\Users\kshah\Downloads\archive\colored_images\Moderate\272d9c043c81.png,2,Moderate
+894a37fc3738,C:\Users\kshah\Downloads\archive\colored_images\No_DR\894a37fc3738.png,0,No DR
+1ee355480567,C:\Users\kshah\Downloads\archive\colored_images\No_DR\1ee355480567.png,0,No DR
+8201cab8322d,C:\Users\kshah\Downloads\archive\colored_images\Severe\8201cab8322d.png,3,Severe
+e3a7671f787b,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e3a7671f787b.png,2,Moderate
+c67117c6ab3b,C:\Users\kshah\Downloads\archive\colored_images\Severe\c67117c6ab3b.png,3,Severe
+a4d41c495666,C:\Users\kshah\Downloads\archive\colored_images\Moderate\a4d41c495666.png,2,Moderate
+684dd88a0d49,C:\Users\kshah\Downloads\archive\colored_images\No_DR\684dd88a0d49.png,0,No DR
+f86d1c404acb,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f86d1c404acb.png,0,No DR
+81704925f759,C:\Users\kshah\Downloads\archive\colored_images\No_DR\81704925f759.png,0,No DR
+b553e7909535,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b553e7909535.png,0,No DR
+d4be0403e6ab,C:\Users\kshah\Downloads\archive\colored_images\Moderate\d4be0403e6ab.png,2,Moderate
+33ffddea8c6e,C:\Users\kshah\Downloads\archive\colored_images\Mild\33ffddea8c6e.png,1,Mild
+189cbbc9e5e3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\189cbbc9e5e3.png,0,No DR
+ad1f7445b1a8,C:\Users\kshah\Downloads\archive\colored_images\Mild\ad1f7445b1a8.png,1,Mild
+540e4973829e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\540e4973829e.png,0,No DR
+4927945ecfed,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4927945ecfed.png,0,No DR
+5c8482926a08,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5c8482926a08.png,2,Moderate
+76c0c7e1b6cb,C:\Users\kshah\Downloads\archive\colored_images\Moderate\76c0c7e1b6cb.png,2,Moderate
+36b5b3c9fb32,C:\Users\kshah\Downloads\archive\colored_images\Severe\36b5b3c9fb32.png,3,Severe
+415d5c5e785f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\415d5c5e785f.png,0,No DR
+01b3aed3ed4c,C:\Users\kshah\Downloads\archive\colored_images\Mild\01b3aed3ed4c.png,1,Mild
+916ec976ff30,C:\Users\kshah\Downloads\archive\colored_images\Severe\916ec976ff30.png,3,Severe
+518e880613de,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\518e880613de.png,4,Proliferative DR
+8ff863f8874f,C:\Users\kshah\Downloads\archive\colored_images\Mild\8ff863f8874f.png,1,Mild
+4a3da369b227,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\4a3da369b227.png,4,Proliferative DR
+482088e6be44,C:\Users\kshah\Downloads\archive\colored_images\No_DR\482088e6be44.png,0,No DR
+e2856afe62c5,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e2856afe62c5.png,2,Moderate
+ae8424cdb029,C:\Users\kshah\Downloads\archive\colored_images\Moderate\ae8424cdb029.png,2,Moderate
+06be1092a062,C:\Users\kshah\Downloads\archive\colored_images\No_DR\06be1092a062.png,0,No DR
+2927665214e1,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2927665214e1.png,0,No DR
+aad0c0ee9268,C:\Users\kshah\Downloads\archive\colored_images\Moderate\aad0c0ee9268.png,2,Moderate
+5321ab64f9ea,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5321ab64f9ea.png,0,No DR
+e2265c383348,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e2265c383348.png,0,No DR
+13063d1bc4ea,C:\Users\kshah\Downloads\archive\colored_images\Moderate\13063d1bc4ea.png,2,Moderate
+b90bc89ce8d8,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\b90bc89ce8d8.png,4,Proliferative DR
+4b237b958555,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4b237b958555.png,0,No DR
+d51e5d7484ea,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d51e5d7484ea.png,0,No DR
+c76664770c07,C:\Users\kshah\Downloads\archive\colored_images\Severe\c76664770c07.png,3,Severe
+23148a40ecb0,C:\Users\kshah\Downloads\archive\colored_images\Moderate\23148a40ecb0.png,2,Moderate
+6f3b62e5b7f5,C:\Users\kshah\Downloads\archive\colored_images\No_DR\6f3b62e5b7f5.png,0,No DR
+71e4130bf5c8,C:\Users\kshah\Downloads\archive\colored_images\Moderate\71e4130bf5c8.png,2,Moderate
+519c6e8f78dc,C:\Users\kshah\Downloads\archive\colored_images\No_DR\519c6e8f78dc.png,0,No DR
+d51b3fe0fa1b,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\d51b3fe0fa1b.png,4,Proliferative DR
+1a90fad9ffa2,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\1a90fad9ffa2.png,4,Proliferative DR
+1d55e689cf84,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1d55e689cf84.png,2,Moderate
+aaaadb174012,C:\Users\kshah\Downloads\archive\colored_images\No_DR\aaaadb174012.png,0,No DR
+35777eb7859d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\35777eb7859d.png,0,No DR
+0423237770a7,C:\Users\kshah\Downloads\archive\colored_images\No_DR\0423237770a7.png,0,No DR
+92e3d608fd3c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\92e3d608fd3c.png,0,No DR
+c52bb7343387,C:\Users\kshah\Downloads\archive\colored_images\Moderate\c52bb7343387.png,2,Moderate
+9d62478042b6,C:\Users\kshah\Downloads\archive\colored_images\No_DR\9d62478042b6.png,0,No DR
+7bc4dd99eee5,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\7bc4dd99eee5.png,4,Proliferative DR
+467b7d9d811c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\467b7d9d811c.png,2,Moderate
+5f6db235c04d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5f6db235c04d.png,0,No DR
+d1a24527a15d,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\d1a24527a15d.png,4,Proliferative DR
+60f15dd68d30,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\60f15dd68d30.png,4,Proliferative DR
+f0546a45ef10,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f0546a45ef10.png,0,No DR
+75a071608ea6,C:\Users\kshah\Downloads\archive\colored_images\No_DR\75a071608ea6.png,0,No DR
+5723d0ec895e,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5723d0ec895e.png,2,Moderate
+b0c9a492e068,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b0c9a492e068.png,0,No DR
+e499434242cc,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e499434242cc.png,2,Moderate
+f2f569a64949,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f2f569a64949.png,0,No DR
+b8dab47a260e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b8dab47a260e.png,0,No DR
+f06e7a9df795,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f06e7a9df795.png,0,No DR
+495255c7492f,C:\Users\kshah\Downloads\archive\colored_images\Mild\495255c7492f.png,1,Mild
+49a4765f8822,C:\Users\kshah\Downloads\archive\colored_images\Moderate\49a4765f8822.png,2,Moderate
+77baa08a1345,C:\Users\kshah\Downloads\archive\colored_images\Moderate\77baa08a1345.png,2,Moderate
+a01c590c444f,C:\Users\kshah\Downloads\archive\colored_images\Moderate\a01c590c444f.png,2,Moderate
+3b9817a39adf,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3b9817a39adf.png,0,No DR
+eedae6b28f96,C:\Users\kshah\Downloads\archive\colored_images\No_DR\eedae6b28f96.png,0,No DR
+001639a390f0,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\001639a390f0.png,4,Proliferative DR
+314862758acf,C:\Users\kshah\Downloads\archive\colored_images\Moderate\314862758acf.png,2,Moderate
+57469423a012,C:\Users\kshah\Downloads\archive\colored_images\Moderate\57469423a012.png,2,Moderate
+2ecbc2e3f239,C:\Users\kshah\Downloads\archive\colored_images\Mild\2ecbc2e3f239.png,1,Mild
+1411c8ab7161,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1411c8ab7161.png,2,Moderate
+1bea04b2bb2d,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1bea04b2bb2d.png,2,Moderate
+93802d1e3c41,C:\Users\kshah\Downloads\archive\colored_images\No_DR\93802d1e3c41.png,0,No DR
+cad5b1a82e60,C:\Users\kshah\Downloads\archive\colored_images\No_DR\cad5b1a82e60.png,0,No DR
+3f6bccf21ce8,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3f6bccf21ce8.png,0,No DR
+a14fcf84bfe1,C:\Users\kshah\Downloads\archive\colored_images\Severe\a14fcf84bfe1.png,3,Severe
+1844a039b4ea,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1844a039b4ea.png,2,Moderate
+531b39880c32,C:\Users\kshah\Downloads\archive\colored_images\Mild\531b39880c32.png,1,Mild
+d91273efb92a,C:\Users\kshah\Downloads\archive\colored_images\Moderate\d91273efb92a.png,2,Moderate
+d6130f2ec903,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d6130f2ec903.png,0,No DR
+e387311a840e,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e387311a840e.png,2,Moderate
+3fd45879afe6,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3fd45879afe6.png,0,No DR
+3dbc90c7ee7d,C:\Users\kshah\Downloads\archive\colored_images\Mild\3dbc90c7ee7d.png,1,Mild
+02cd34a85b24,C:\Users\kshah\Downloads\archive\colored_images\No_DR\02cd34a85b24.png,0,No DR
+840a06a9c690,C:\Users\kshah\Downloads\archive\colored_images\No_DR\840a06a9c690.png,0,No DR
+b37aae3c8fe1,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\b37aae3c8fe1.png,4,Proliferative DR
+a62e995f167c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a62e995f167c.png,0,No DR
+62cc7ddb53b6,C:\Users\kshah\Downloads\archive\colored_images\Moderate\62cc7ddb53b6.png,2,Moderate
+b92eacd1392a,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b92eacd1392a.png,0,No DR
+233d948e2544,C:\Users\kshah\Downloads\archive\colored_images\No_DR\233d948e2544.png,0,No DR
+abe940882578,C:\Users\kshah\Downloads\archive\colored_images\No_DR\abe940882578.png,0,No DR
+5b72ff04333d,C:\Users\kshah\Downloads\archive\colored_images\Mild\5b72ff04333d.png,1,Mild
+7350c50667c5,C:\Users\kshah\Downloads\archive\colored_images\Moderate\7350c50667c5.png,2,Moderate
+fbdc796290d4,C:\Users\kshah\Downloads\archive\colored_images\No_DR\fbdc796290d4.png,0,No DR
+1269ab57c2e6,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1269ab57c2e6.png,2,Moderate
+5b301a6d1ac7,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5b301a6d1ac7.png,2,Moderate
+b9fe7da14a32,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b9fe7da14a32.png,0,No DR
+1b329a127307,C:\Users\kshah\Downloads\archive\colored_images\Mild\1b329a127307.png,1,Mild
+8e67f2d7e0ee,C:\Users\kshah\Downloads\archive\colored_images\No_DR\8e67f2d7e0ee.png,0,No DR
+7b211d8bd249,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\7b211d8bd249.png,4,Proliferative DR
+499c8df39222,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\499c8df39222.png,4,Proliferative DR
+1eee55494271,C:\Users\kshah\Downloads\archive\colored_images\No_DR\1eee55494271.png,0,No DR
+62b4be2799ca,C:\Users\kshah\Downloads\archive\colored_images\No_DR\62b4be2799ca.png,0,No DR
+8596a24a14bd,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\8596a24a14bd.png,4,Proliferative DR
+7a0cff4c24b2,C:\Users\kshah\Downloads\archive\colored_images\Moderate\7a0cff4c24b2.png,2,Moderate
+cffc50047828,C:\Users\kshah\Downloads\archive\colored_images\No_DR\cffc50047828.png,0,No DR
+ae61e19fb766,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ae61e19fb766.png,0,No DR
+5ad3dabeb2cd,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5ad3dabeb2cd.png,0,No DR
+9f1b14dfa14c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\9f1b14dfa14c.png,0,No DR
+62ab144d5cee,C:\Users\kshah\Downloads\archive\colored_images\Moderate\62ab144d5cee.png,2,Moderate
+13c191b59ed0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\13c191b59ed0.png,0,No DR
+cf603a9ef2d5,C:\Users\kshah\Downloads\archive\colored_images\Mild\cf603a9ef2d5.png,1,Mild
+3fe282197c1c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3fe282197c1c.png,0,No DR
+025a169a0bb0,C:\Users\kshah\Downloads\archive\colored_images\Moderate\025a169a0bb0.png,2,Moderate
+6a905a7202d2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\6a905a7202d2.png,0,No DR
+8f9819752ca0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\8f9819752ca0.png,0,No DR
+95a4cc805c7b,C:\Users\kshah\Downloads\archive\colored_images\Mild\95a4cc805c7b.png,1,Mild
+4df6a81b476e,C:\Users\kshah\Downloads\archive\colored_images\Severe\4df6a81b476e.png,3,Severe
+30db694bee42,C:\Users\kshah\Downloads\archive\colored_images\No_DR\30db694bee42.png,0,No DR
+d99dd99be001,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d99dd99be001.png,0,No DR
+b033ab4fb723,C:\Users\kshah\Downloads\archive\colored_images\Moderate\b033ab4fb723.png,2,Moderate
+73881f55a3ec,C:\Users\kshah\Downloads\archive\colored_images\Mild\73881f55a3ec.png,1,Mild
+f90f8931a9bc,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f90f8931a9bc.png,0,No DR
+784d6d302f98,C:\Users\kshah\Downloads\archive\colored_images\No_DR\784d6d302f98.png,0,No DR
+8114d6a160df,C:\Users\kshah\Downloads\archive\colored_images\Mild\8114d6a160df.png,1,Mild
+72c31aa48e2c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\72c31aa48e2c.png,0,No DR
+d5ad3362424c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d5ad3362424c.png,0,No DR
+99240ee00485,C:\Users\kshah\Downloads\archive\colored_images\No_DR\99240ee00485.png,0,No DR
+f0c13be90519,C:\Users\kshah\Downloads\archive\colored_images\Mild\f0c13be90519.png,1,Mild
+5b2648ad455e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5b2648ad455e.png,0,No DR
+4731e708ede3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4731e708ede3.png,0,No DR
+5a03fe3ed15c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5a03fe3ed15c.png,2,Moderate
+2bb3c492d6d3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2bb3c492d6d3.png,0,No DR
+f3b6b7ca1eb1,C:\Users\kshah\Downloads\archive\colored_images\Moderate\f3b6b7ca1eb1.png,2,Moderate
+7d626a7ffe76,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\7d626a7ffe76.png,4,Proliferative DR
+6762b2b48ea5,C:\Users\kshah\Downloads\archive\colored_images\Mild\6762b2b48ea5.png,1,Mild
+d97911a32918,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d97911a32918.png,0,No DR
+aa5ce75edcf5,C:\Users\kshah\Downloads\archive\colored_images\Moderate\aa5ce75edcf5.png,2,Moderate
+6294b378d09f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\6294b378d09f.png,0,No DR
+e42d9a94a66d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e42d9a94a66d.png,0,No DR
+460893cd86e3,C:\Users\kshah\Downloads\archive\colored_images\Moderate\460893cd86e3.png,2,Moderate
+e85d410d6836,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e85d410d6836.png,2,Moderate
+9a56cfb980ec,C:\Users\kshah\Downloads\archive\colored_images\No_DR\9a56cfb980ec.png,0,No DR
+20688cb25704,C:\Users\kshah\Downloads\archive\colored_images\Moderate\20688cb25704.png,2,Moderate
+542964865b1e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\542964865b1e.png,0,No DR
+de4cdabbce6d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\de4cdabbce6d.png,0,No DR
+633fe9dbaf39,C:\Users\kshah\Downloads\archive\colored_images\No_DR\633fe9dbaf39.png,0,No DR
+e12df54e0d1e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e12df54e0d1e.png,0,No DR
+64fedbf97473,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\64fedbf97473.png,4,Proliferative DR
+dcf109df1a2b,C:\Users\kshah\Downloads\archive\colored_images\No_DR\dcf109df1a2b.png,0,No DR
+86722fcd802c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\86722fcd802c.png,2,Moderate
+084c02cf077f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\084c02cf077f.png,0,No DR
+958c1fa044ba,C:\Users\kshah\Downloads\archive\colored_images\No_DR\958c1fa044ba.png,0,No DR
+362c4a96cebb,C:\Users\kshah\Downloads\archive\colored_images\Moderate\362c4a96cebb.png,2,Moderate
+b3f31c371e59,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b3f31c371e59.png,0,No DR
+6dfd80748e72,C:\Users\kshah\Downloads\archive\colored_images\Moderate\6dfd80748e72.png,2,Moderate
+6089fa333013,C:\Users\kshah\Downloads\archive\colored_images\Severe\6089fa333013.png,3,Severe
+253e96488cfb,C:\Users\kshah\Downloads\archive\colored_images\No_DR\253e96488cfb.png,0,No DR
+3254e48c8aa0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3254e48c8aa0.png,0,No DR
+2d07162a13b1,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2d07162a13b1.png,0,No DR
+1006345f70b7,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1006345f70b7.png,2,Moderate
+3580a545016d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3580a545016d.png,0,No DR
+4b6cb0bcfd44,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4b6cb0bcfd44.png,0,No DR
+aa841de1ee82,C:\Users\kshah\Downloads\archive\colored_images\Moderate\aa841de1ee82.png,2,Moderate
+3e61703b5ab2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3e61703b5ab2.png,0,No DR
+42b08dca9b2f,C:\Users\kshah\Downloads\archive\colored_images\Moderate\42b08dca9b2f.png,2,Moderate
+7455e2b5fc57,C:\Users\kshah\Downloads\archive\colored_images\Moderate\7455e2b5fc57.png,2,Moderate
+495106ae3b68,C:\Users\kshah\Downloads\archive\colored_images\No_DR\495106ae3b68.png,0,No DR
+2665f72e2dd3,C:\Users\kshah\Downloads\archive\colored_images\Severe\2665f72e2dd3.png,3,Severe
+4e43d05cc2ef,C:\Users\kshah\Downloads\archive\colored_images\Moderate\4e43d05cc2ef.png,2,Moderate
+f7defe70afc3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f7defe70afc3.png,0,No DR
+49e4b95ee2dc,C:\Users\kshah\Downloads\archive\colored_images\No_DR\49e4b95ee2dc.png,0,No DR
+a82a12ad3fb1,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a82a12ad3fb1.png,0,No DR
+8d3d67661620,C:\Users\kshah\Downloads\archive\colored_images\Moderate\8d3d67661620.png,2,Moderate
+cb28adab4e8a,C:\Users\kshah\Downloads\archive\colored_images\No_DR\cb28adab4e8a.png,0,No DR
+2d870833c0c9,C:\Users\kshah\Downloads\archive\colored_images\Moderate\2d870833c0c9.png,2,Moderate
+4393c5bc576a,C:\Users\kshah\Downloads\archive\colored_images\Mild\4393c5bc576a.png,1,Mild
+e5f73f2855c0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e5f73f2855c0.png,0,No DR
+702de9dcde32,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\702de9dcde32.png,4,Proliferative DR
+03a7f4a5786f,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\03a7f4a5786f.png,4,Proliferative DR
+261c6bd63bff,C:\Users\kshah\Downloads\archive\colored_images\Moderate\261c6bd63bff.png,2,Moderate
+e3cd96cb094c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e3cd96cb094c.png,0,No DR
+73ef3c3dcbe4,C:\Users\kshah\Downloads\archive\colored_images\No_DR\73ef3c3dcbe4.png,0,No DR
+3178559fbf57,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3178559fbf57.png,0,No DR
+762d6e5d5068,C:\Users\kshah\Downloads\archive\colored_images\Severe\762d6e5d5068.png,3,Severe
+5a2c27b95c7c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5a2c27b95c7c.png,2,Moderate
+ca7570c5925c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\ca7570c5925c.png,2,Moderate
+8688f3d0fcaf,C:\Users\kshah\Downloads\archive\colored_images\Severe\8688f3d0fcaf.png,3,Severe
+1b32e1d775ea,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\1b32e1d775ea.png,4,Proliferative DR
+260a455692b5,C:\Users\kshah\Downloads\archive\colored_images\No_DR\260a455692b5.png,0,No DR
+8958a4d17b7e,C:\Users\kshah\Downloads\archive\colored_images\Severe\8958a4d17b7e.png,3,Severe
+ebd96d853918,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ebd96d853918.png,0,No DR
+2b2f5a0f880d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2b2f5a0f880d.png,0,No DR
+5ed6dc419e4d,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5ed6dc419e4d.png,2,Moderate
+f85fd4fac887,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f85fd4fac887.png,0,No DR
+f549294e12e1,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\f549294e12e1.png,4,Proliferative DR
+a00b4cb250a7,C:\Users\kshah\Downloads\archive\colored_images\Mild\a00b4cb250a7.png,1,Mild
+b56340f472d2,C:\Users\kshah\Downloads\archive\colored_images\Mild\b56340f472d2.png,1,Mild
+d968a983d4d2,C:\Users\kshah\Downloads\archive\colored_images\Moderate\d968a983d4d2.png,2,Moderate
+af5a0bc4e1fa,C:\Users\kshah\Downloads\archive\colored_images\No_DR\af5a0bc4e1fa.png,0,No DR
+0e0003ddd8df,C:\Users\kshah\Downloads\archive\colored_images\No_DR\0e0003ddd8df.png,0,No DR
+5347b4c8e9b3,C:\Users\kshah\Downloads\archive\colored_images\Mild\5347b4c8e9b3.png,1,Mild
+49c5e7f6b8d2,C:\Users\kshah\Downloads\archive\colored_images\Mild\49c5e7f6b8d2.png,1,Mild
+d4583e9525dc,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d4583e9525dc.png,0,No DR
+3c1efa38d0da,C:\Users\kshah\Downloads\archive\colored_images\Moderate\3c1efa38d0da.png,2,Moderate
+6a57a3db3eff,C:\Users\kshah\Downloads\archive\colored_images\No_DR\6a57a3db3eff.png,0,No DR
+7d0a871c45db,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7d0a871c45db.png,0,No DR
+7c52fe73e748,C:\Users\kshah\Downloads\archive\colored_images\Moderate\7c52fe73e748.png,2,Moderate
+873dcc0b468f,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\873dcc0b468f.png,4,Proliferative DR
+0a74c92e287c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\0a74c92e287c.png,0,No DR
+76cb010f7aa0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\76cb010f7aa0.png,0,No DR
+4d1cf360b2d7,C:\Users\kshah\Downloads\archive\colored_images\Moderate\4d1cf360b2d7.png,2,Moderate
+b6d9974443ce,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b6d9974443ce.png,0,No DR
+7ad0c4975890,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7ad0c4975890.png,0,No DR
+224bb938e2dd,C:\Users\kshah\Downloads\archive\colored_images\Moderate\224bb938e2dd.png,2,Moderate
+941d874c8afb,C:\Users\kshah\Downloads\archive\colored_images\No_DR\941d874c8afb.png,0,No DR
+07596907347b,C:\Users\kshah\Downloads\archive\colored_images\No_DR\07596907347b.png,0,No DR
+10fca1abf338,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\10fca1abf338.png,4,Proliferative DR
+b0f8613305a3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b0f8613305a3.png,0,No DR
+f952ad2e4356,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f952ad2e4356.png,0,No DR
+aa31bc6b8f4d,C:\Users\kshah\Downloads\archive\colored_images\Moderate\aa31bc6b8f4d.png,2,Moderate
+1c0cf251b426,C:\Users\kshah\Downloads\archive\colored_images\Mild\1c0cf251b426.png,1,Mild
+289a47dcbb82,C:\Users\kshah\Downloads\archive\colored_images\No_DR\289a47dcbb82.png,0,No DR
+45c39ab9e797,C:\Users\kshah\Downloads\archive\colored_images\Moderate\45c39ab9e797.png,2,Moderate
+2d558de2cabe,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2d558de2cabe.png,0,No DR
+5fcff7280019,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5fcff7280019.png,0,No DR
+093a42649c29,C:\Users\kshah\Downloads\archive\colored_images\Severe\093a42649c29.png,3,Severe
+848e66b9e199,C:\Users\kshah\Downloads\archive\colored_images\No_DR\848e66b9e199.png,0,No DR
+895fe2bfc5b6,C:\Users\kshah\Downloads\archive\colored_images\No_DR\895fe2bfc5b6.png,0,No DR
+4faf4063db8c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4faf4063db8c.png,0,No DR
+8185ce1cdcef,C:\Users\kshah\Downloads\archive\colored_images\No_DR\8185ce1cdcef.png,0,No DR
+bda91b76095b,C:\Users\kshah\Downloads\archive\colored_images\No_DR\bda91b76095b.png,0,No DR
+28a4d00927b7,C:\Users\kshah\Downloads\archive\colored_images\Moderate\28a4d00927b7.png,2,Moderate
+51d0034d177d,C:\Users\kshah\Downloads\archive\colored_images\Moderate\51d0034d177d.png,2,Moderate
+d9a475dfe59a,C:\Users\kshah\Downloads\archive\colored_images\Moderate\d9a475dfe59a.png,2,Moderate
+165c548185f8,C:\Users\kshah\Downloads\archive\colored_images\No_DR\165c548185f8.png,0,No DR
+2c77bf969079,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2c77bf969079.png,0,No DR
+7179f85bfd6f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7179f85bfd6f.png,0,No DR
+461fa5292fda,C:\Users\kshah\Downloads\archive\colored_images\No_DR\461fa5292fda.png,0,No DR
+ffec9a18a3ce,C:\Users\kshah\Downloads\archive\colored_images\Moderate\ffec9a18a3ce.png,2,Moderate
+664b1f9a2087,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\664b1f9a2087.png,4,Proliferative DR
+7ccf9d25dc48,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7ccf9d25dc48.png,0,No DR
+82d364726a58,C:\Users\kshah\Downloads\archive\colored_images\No_DR\82d364726a58.png,0,No DR
+f58f0b2fd718,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f58f0b2fd718.png,0,No DR
+697538183db5,C:\Users\kshah\Downloads\archive\colored_images\Severe\697538183db5.png,3,Severe
+96793edb1003,C:\Users\kshah\Downloads\archive\colored_images\No_DR\96793edb1003.png,0,No DR
+b9127e38d9b9,C:\Users\kshah\Downloads\archive\colored_images\Moderate\b9127e38d9b9.png,2,Moderate
+dbd062558b81,C:\Users\kshah\Downloads\archive\colored_images\Mild\dbd062558b81.png,1,Mild
+b200c23b299b,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b200c23b299b.png,0,No DR
+20f86e068276,C:\Users\kshah\Downloads\archive\colored_images\No_DR\20f86e068276.png,0,No DR
+03c85870824c,C:\Users\kshah\Downloads\archive\colored_images\Severe\03c85870824c.png,3,Severe
+bf1b7e21e774,C:\Users\kshah\Downloads\archive\colored_images\Moderate\bf1b7e21e774.png,2,Moderate
+ab3c505b624f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ab3c505b624f.png,0,No DR
+ae2c3f6312ef,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ae2c3f6312ef.png,0,No DR
+2a7373eeb352,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2a7373eeb352.png,0,No DR
+b70e7c26f51e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b70e7c26f51e.png,0,No DR
+d7ac4a0c9760,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d7ac4a0c9760.png,0,No DR
+aafe980edd0c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\aafe980edd0c.png,0,No DR
+8d4d14a4ab07,C:\Users\kshah\Downloads\archive\colored_images\No_DR\8d4d14a4ab07.png,0,No DR
+80c67efc8101,C:\Users\kshah\Downloads\archive\colored_images\No_DR\80c67efc8101.png,0,No DR
+50840c36f0b4,C:\Users\kshah\Downloads\archive\colored_images\Mild\50840c36f0b4.png,1,Mild
+aa6673241154,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\aa6673241154.png,4,Proliferative DR
+74211a2b6dcf,C:\Users\kshah\Downloads\archive\colored_images\No_DR\74211a2b6dcf.png,0,No DR
+78a577c3e0bf,C:\Users\kshah\Downloads\archive\colored_images\Moderate\78a577c3e0bf.png,2,Moderate
+af831c158744,C:\Users\kshah\Downloads\archive\colored_images\Moderate\af831c158744.png,2,Moderate
+6a91eb157f47,C:\Users\kshah\Downloads\archive\colored_images\Moderate\6a91eb157f47.png,2,Moderate
+3d2ecffe0386,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3d2ecffe0386.png,0,No DR
+a95858e052d6,C:\Users\kshah\Downloads\archive\colored_images\Mild\a95858e052d6.png,1,Mild
+6f0463c1ff18,C:\Users\kshah\Downloads\archive\colored_images\Moderate\6f0463c1ff18.png,2,Moderate
+d83d0695e215,C:\Users\kshah\Downloads\archive\colored_images\Moderate\d83d0695e215.png,2,Moderate
+04aef84a2cc1,C:\Users\kshah\Downloads\archive\colored_images\No_DR\04aef84a2cc1.png,0,No DR
+4c129470cec4,C:\Users\kshah\Downloads\archive\colored_images\Mild\4c129470cec4.png,1,Mild
+5e505e25cd3e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5e505e25cd3e.png,0,No DR
+ed2ef440d22c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ed2ef440d22c.png,0,No DR
+9cedf5c7016b,C:\Users\kshah\Downloads\archive\colored_images\Moderate\9cedf5c7016b.png,2,Moderate
+454a944eb557,C:\Users\kshah\Downloads\archive\colored_images\No_DR\454a944eb557.png,0,No DR
+75a7bc945b7d,C:\Users\kshah\Downloads\archive\colored_images\Moderate\75a7bc945b7d.png,2,Moderate
+ba735b286d62,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\ba735b286d62.png,4,Proliferative DR
+bab776139279,C:\Users\kshah\Downloads\archive\colored_images\No_DR\bab776139279.png,0,No DR
+876deb29f000,C:\Users\kshah\Downloads\archive\colored_images\No_DR\876deb29f000.png,0,No DR
+19b0e3c734f5,C:\Users\kshah\Downloads\archive\colored_images\No_DR\19b0e3c734f5.png,0,No DR
+5e5275ddee29,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5e5275ddee29.png,0,No DR
+b019a49787c1,C:\Users\kshah\Downloads\archive\colored_images\Severe\b019a49787c1.png,3,Severe
+43f22d1be8dd,C:\Users\kshah\Downloads\archive\colored_images\No_DR\43f22d1be8dd.png,0,No DR
+1ca35d483772,C:\Users\kshah\Downloads\archive\colored_images\No_DR\1ca35d483772.png,0,No DR
+7ba6b23c4b46,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7ba6b23c4b46.png,0,No DR
+7c2e852171c0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7c2e852171c0.png,0,No DR
+d141728fa392,C:\Users\kshah\Downloads\archive\colored_images\Moderate\d141728fa392.png,2,Moderate
+82e5bc01f8a4,C:\Users\kshah\Downloads\archive\colored_images\No_DR\82e5bc01f8a4.png,0,No DR
+f3a4751af42e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f3a4751af42e.png,0,No DR
+e26bcae6c67b,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e26bcae6c67b.png,0,No DR
+7f2123bc89a3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7f2123bc89a3.png,0,No DR
+fdc685055659,C:\Users\kshah\Downloads\archive\colored_images\No_DR\fdc685055659.png,0,No DR
+3435fd8675a2,C:\Users\kshah\Downloads\archive\colored_images\Severe\3435fd8675a2.png,3,Severe
+a654b25124c3,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a654b25124c3.png,0,No DR
+67ed8cc78b97,C:\Users\kshah\Downloads\archive\colored_images\No_DR\67ed8cc78b97.png,0,No DR
+80a02014b418,C:\Users\kshah\Downloads\archive\colored_images\Mild\80a02014b418.png,1,Mild
+84b472c49cfa,C:\Users\kshah\Downloads\archive\colored_images\No_DR\84b472c49cfa.png,0,No DR
+daeaa5d8cf70,C:\Users\kshah\Downloads\archive\colored_images\Moderate\daeaa5d8cf70.png,2,Moderate
+6b91e99c9408,C:\Users\kshah\Downloads\archive\colored_images\No_DR\6b91e99c9408.png,0,No DR
+0fcfc6301f3d,C:\Users\kshah\Downloads\archive\colored_images\Moderate\0fcfc6301f3d.png,2,Moderate
+f85c78201a50,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f85c78201a50.png,0,No DR
+bf7047dc683c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\bf7047dc683c.png,2,Moderate
+af828dab3ffc,C:\Users\kshah\Downloads\archive\colored_images\Moderate\af828dab3ffc.png,2,Moderate
+4b6895d0cf8d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4b6895d0cf8d.png,0,No DR
+dd3176bacfe2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\dd3176bacfe2.png,0,No DR
+b1f4122fd36a,C:\Users\kshah\Downloads\archive\colored_images\Moderate\b1f4122fd36a.png,2,Moderate
+1f4bf8e28b41,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1f4bf8e28b41.png,2,Moderate
+b0d6417bad3e,C:\Users\kshah\Downloads\archive\colored_images\Moderate\b0d6417bad3e.png,2,Moderate
+bfefa7344e7d,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\bfefa7344e7d.png,4,Proliferative DR
+999115d9386b,C:\Users\kshah\Downloads\archive\colored_images\Moderate\999115d9386b.png,2,Moderate
+7ddcfcea7369,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7ddcfcea7369.png,0,No DR
+568455854a11,C:\Users\kshah\Downloads\archive\colored_images\No_DR\568455854a11.png,0,No DR
+c3789c1dab96,C:\Users\kshah\Downloads\archive\colored_images\No_DR\c3789c1dab96.png,0,No DR
+b842b43cb7fb,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b842b43cb7fb.png,0,No DR
+8241e43408a8,C:\Users\kshah\Downloads\archive\colored_images\No_DR\8241e43408a8.png,0,No DR
+3d663a6a50a3,C:\Users\kshah\Downloads\archive\colored_images\Moderate\3d663a6a50a3.png,2,Moderate
+77a1f1398fdb,C:\Users\kshah\Downloads\archive\colored_images\No_DR\77a1f1398fdb.png,0,No DR
+157d17349cc6,C:\Users\kshah\Downloads\archive\colored_images\Moderate\157d17349cc6.png,2,Moderate
+17f6c7072f61,C:\Users\kshah\Downloads\archive\colored_images\No_DR\17f6c7072f61.png,0,No DR
+5cc6dea19614,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5cc6dea19614.png,2,Moderate
+64eb5a79dfdd,C:\Users\kshah\Downloads\archive\colored_images\Mild\64eb5a79dfdd.png,1,Mild
+e33766353db2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e33766353db2.png,0,No DR
+d18f6431ebce,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d18f6431ebce.png,0,No DR
+3fd7df6099e3,C:\Users\kshah\Downloads\archive\colored_images\Moderate\3fd7df6099e3.png,2,Moderate
+7550966ef777,C:\Users\kshah\Downloads\archive\colored_images\Moderate\7550966ef777.png,2,Moderate
+675de69373f8,C:\Users\kshah\Downloads\archive\colored_images\No_DR\675de69373f8.png,0,No DR
+2221cf5c7935,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2221cf5c7935.png,0,No DR
+3bf2deaa5ef0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3bf2deaa5ef0.png,0,No DR
+78bcdffb8785,C:\Users\kshah\Downloads\archive\colored_images\Mild\78bcdffb8785.png,1,Mild
+da949aa67a4f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\da949aa67a4f.png,0,No DR
+3428230bf1bd,C:\Users\kshah\Downloads\archive\colored_images\Moderate\3428230bf1bd.png,2,Moderate
+33b91def2035,C:\Users\kshah\Downloads\archive\colored_images\No_DR\33b91def2035.png,0,No DR
+a627eb8c08c5,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a627eb8c08c5.png,0,No DR
+6d3d1fe6c32a,C:\Users\kshah\Downloads\archive\colored_images\Moderate\6d3d1fe6c32a.png,2,Moderate
+70d0392397de,C:\Users\kshah\Downloads\archive\colored_images\No_DR\70d0392397de.png,0,No DR
+e1c02f6c3362,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e1c02f6c3362.png,0,No DR
+eabf421f94d0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\eabf421f94d0.png,0,No DR
+b835b6e31a59,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b835b6e31a59.png,0,No DR
+2ef10194e80d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2ef10194e80d.png,0,No DR
+f02956bd7c50,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f02956bd7c50.png,0,No DR
+7526cf435753,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7526cf435753.png,0,No DR
+0dbaa09a458c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\0dbaa09a458c.png,2,Moderate
+184a185e7447,C:\Users\kshah\Downloads\archive\colored_images\No_DR\184a185e7447.png,0,No DR
+4dd14c380696,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4dd14c380696.png,0,No DR
+38c7153457e2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\38c7153457e2.png,0,No DR
+8dc22e65c06f,C:\Users\kshah\Downloads\archive\colored_images\Mild\8dc22e65c06f.png,1,Mild
+194814669fee,C:\Users\kshah\Downloads\archive\colored_images\Mild\194814669fee.png,1,Mild
+196e6a186452,C:\Users\kshah\Downloads\archive\colored_images\Moderate\196e6a186452.png,2,Moderate
+db52626d450c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\db52626d450c.png,0,No DR
+5d4e5fd34d91,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5d4e5fd34d91.png,0,No DR
+cae51154e1ce,C:\Users\kshah\Downloads\archive\colored_images\Mild\cae51154e1ce.png,1,Mild
+0ef4c61dc056,C:\Users\kshah\Downloads\archive\colored_images\No_DR\0ef4c61dc056.png,0,No DR
+c81c6911f5e0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\c81c6911f5e0.png,0,No DR
+352e4a939242,C:\Users\kshah\Downloads\archive\colored_images\Severe\352e4a939242.png,3,Severe
+735836b1ffa6,C:\Users\kshah\Downloads\archive\colored_images\No_DR\735836b1ffa6.png,0,No DR
+63d217b059b6,C:\Users\kshah\Downloads\archive\colored_images\Moderate\63d217b059b6.png,2,Moderate
+de778495a1cd,C:\Users\kshah\Downloads\archive\colored_images\Moderate\de778495a1cd.png,2,Moderate
+b83a6eca125f,C:\Users\kshah\Downloads\archive\colored_images\Moderate\b83a6eca125f.png,2,Moderate
+9b093fe95d6b,C:\Users\kshah\Downloads\archive\colored_images\Severe\9b093fe95d6b.png,3,Severe
+f4874247ede6,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f4874247ede6.png,0,No DR
+3796af4d987a,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\3796af4d987a.png,4,Proliferative DR
+92f313287a29,C:\Users\kshah\Downloads\archive\colored_images\Moderate\92f313287a29.png,2,Moderate
+8bad12d70368,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\8bad12d70368.png,4,Proliferative DR
+772af553b8b7,C:\Users\kshah\Downloads\archive\colored_images\Severe\772af553b8b7.png,3,Severe
+1da25637859b,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1da25637859b.png,2,Moderate
+879744b9dc65,C:\Users\kshah\Downloads\archive\colored_images\Moderate\879744b9dc65.png,2,Moderate
+7adfb8fc0621,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7adfb8fc0621.png,0,No DR
+310c27067ac0,C:\Users\kshah\Downloads\archive\colored_images\Moderate\310c27067ac0.png,2,Moderate
+3ca8be3b40d6,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3ca8be3b40d6.png,0,No DR
+ac2c814949f9,C:\Users\kshah\Downloads\archive\colored_images\Moderate\ac2c814949f9.png,2,Moderate
+3486f7096276,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3486f7096276.png,0,No DR
+9a28d4e8aef0,C:\Users\kshah\Downloads\archive\colored_images\Moderate\9a28d4e8aef0.png,2,Moderate
+ca2b54b95ade,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ca2b54b95ade.png,0,No DR
+9033f1493da1,C:\Users\kshah\Downloads\archive\colored_images\Moderate\9033f1493da1.png,2,Moderate
+00cb6555d108,C:\Users\kshah\Downloads\archive\colored_images\Mild\00cb6555d108.png,1,Mild
+8e4a354e3da2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\8e4a354e3da2.png,0,No DR
+e66855a5c583,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e66855a5c583.png,0,No DR
+aed4e743c230,C:\Users\kshah\Downloads\archive\colored_images\Moderate\aed4e743c230.png,2,Moderate
+613028ede6a0,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\613028ede6a0.png,4,Proliferative DR
+1e742358e0b9,C:\Users\kshah\Downloads\archive\colored_images\No_DR\1e742358e0b9.png,0,No DR
+269f0792f11f,C:\Users\kshah\Downloads\archive\colored_images\Moderate\269f0792f11f.png,2,Moderate
+df9cb3729eb1,C:\Users\kshah\Downloads\archive\colored_images\No_DR\df9cb3729eb1.png,0,No DR
+650fbed3fdca,C:\Users\kshah\Downloads\archive\colored_images\Moderate\650fbed3fdca.png,2,Moderate
+4a7dc013e802,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\4a7dc013e802.png,4,Proliferative DR
+ae2e888905ba,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ae2e888905ba.png,0,No DR
+234399352d36,C:\Users\kshah\Downloads\archive\colored_images\Moderate\234399352d36.png,2,Moderate
+c7d0deb71576,C:\Users\kshah\Downloads\archive\colored_images\No_DR\c7d0deb71576.png,0,No DR
+cfed7c1172ec,C:\Users\kshah\Downloads\archive\colored_images\No_DR\cfed7c1172ec.png,0,No DR
+44c869174e3a,C:\Users\kshah\Downloads\archive\colored_images\Moderate\44c869174e3a.png,2,Moderate
+4360a112db10,C:\Users\kshah\Downloads\archive\colored_images\Severe\4360a112db10.png,3,Severe
+6cd606dc52e9,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\6cd606dc52e9.png,4,Proliferative DR
+1943983492e5,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1943983492e5.png,2,Moderate
+58b866484a05,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\58b866484a05.png,4,Proliferative DR
+780be525036d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\780be525036d.png,0,No DR
+a8a6588c8eb7,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a8a6588c8eb7.png,0,No DR
+54038e56131d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\54038e56131d.png,0,No DR
+902dc5a91a3f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\902dc5a91a3f.png,0,No DR
+18621b9ca978,C:\Users\kshah\Downloads\archive\colored_images\No_DR\18621b9ca978.png,0,No DR
+7427dedafccf,C:\Users\kshah\Downloads\archive\colored_images\Mild\7427dedafccf.png,1,Mild
+d7078e8b0349,C:\Users\kshah\Downloads\archive\colored_images\No_DR\d7078e8b0349.png,0,No DR
+85f99e7e4052,C:\Users\kshah\Downloads\archive\colored_images\No_DR\85f99e7e4052.png,0,No DR
+3c311c9109b0,C:\Users\kshah\Downloads\archive\colored_images\Moderate\3c311c9109b0.png,2,Moderate
+31360e44ac64,C:\Users\kshah\Downloads\archive\colored_images\No_DR\31360e44ac64.png,0,No DR
+f00ce9b9d6f4,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f00ce9b9d6f4.png,0,No DR
+db690e2d02f8,C:\Users\kshah\Downloads\archive\colored_images\Mild\db690e2d02f8.png,1,Mild
+4e54ccfd49b2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4e54ccfd49b2.png,0,No DR
+e34fa07bd64d,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e34fa07bd64d.png,2,Moderate
+57a5f1015504,C:\Users\kshah\Downloads\archive\colored_images\Moderate\57a5f1015504.png,2,Moderate
+ea4dcb055139,C:\Users\kshah\Downloads\archive\colored_images\Moderate\ea4dcb055139.png,2,Moderate
+f3b27ac2d371,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f3b27ac2d371.png,0,No DR
+059bc89df7f4,C:\Users\kshah\Downloads\archive\colored_images\Mild\059bc89df7f4.png,1,Mild
+ea5c42a78979,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ea5c42a78979.png,0,No DR
+53f6c1c65c04,C:\Users\kshah\Downloads\archive\colored_images\Mild\53f6c1c65c04.png,1,Mild
+2821998fc002,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2821998fc002.png,0,No DR
+8d8aca52c07b,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\8d8aca52c07b.png,4,Proliferative DR
+3f44d749cd0b,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3f44d749cd0b.png,0,No DR
+6a244e855d0e,C:\Users\kshah\Downloads\archive\colored_images\Severe\6a244e855d0e.png,3,Severe
+e5d56f4f359b,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e5d56f4f359b.png,2,Moderate
+c98f623d08d1,C:\Users\kshah\Downloads\archive\colored_images\No_DR\c98f623d08d1.png,0,No DR
+bec0acd539b2,C:\Users\kshah\Downloads\archive\colored_images\Severe\bec0acd539b2.png,3,Severe
+683023cda6a5,C:\Users\kshah\Downloads\archive\colored_images\No_DR\683023cda6a5.png,0,No DR
+5d024177e214,C:\Users\kshah\Downloads\archive\colored_images\Moderate\5d024177e214.png,2,Moderate
+a06e5ac695ce,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a06e5ac695ce.png,0,No DR
+6155cf375354,C:\Users\kshah\Downloads\archive\colored_images\No_DR\6155cf375354.png,0,No DR
+04ac765f91a1,C:\Users\kshah\Downloads\archive\colored_images\Mild\04ac765f91a1.png,1,Mild
+7ea756985353,C:\Users\kshah\Downloads\archive\colored_images\Mild\7ea756985353.png,1,Mild
+a6731dd737af,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a6731dd737af.png,0,No DR
+705f508d1e42,C:\Users\kshah\Downloads\archive\colored_images\No_DR\705f508d1e42.png,0,No DR
+09f6ab477654,C:\Users\kshah\Downloads\archive\colored_images\Moderate\09f6ab477654.png,2,Moderate
+891392c9683c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\891392c9683c.png,2,Moderate
+e96bd80a8a53,C:\Users\kshah\Downloads\archive\colored_images\Mild\e96bd80a8a53.png,1,Mild
+cd48cfab4e44,C:\Users\kshah\Downloads\archive\colored_images\No_DR\cd48cfab4e44.png,0,No DR
+496155f71d0a,C:\Users\kshah\Downloads\archive\colored_images\No_DR\496155f71d0a.png,0,No DR
+ab03d50bba2f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ab03d50bba2f.png,0,No DR
+475c7ded0f7a,C:\Users\kshah\Downloads\archive\colored_images\Moderate\475c7ded0f7a.png,2,Moderate
+6d292ca4c9ad,C:\Users\kshah\Downloads\archive\colored_images\Mild\6d292ca4c9ad.png,1,Mild
+52dbec057cc8,C:\Users\kshah\Downloads\archive\colored_images\Moderate\52dbec057cc8.png,2,Moderate
+435414ccccf7,C:\Users\kshah\Downloads\archive\colored_images\No_DR\435414ccccf7.png,0,No DR
+66a0bf258013,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\66a0bf258013.png,4,Proliferative DR
+d10d315f123f,C:\Users\kshah\Downloads\archive\colored_images\Moderate\d10d315f123f.png,2,Moderate
+39b5b05d6cd9,C:\Users\kshah\Downloads\archive\colored_images\Moderate\39b5b05d6cd9.png,2,Moderate
+2974c6ad1d58,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2974c6ad1d58.png,0,No DR
+d06ccd0cf4b8,C:\Users\kshah\Downloads\archive\colored_images\Mild\d06ccd0cf4b8.png,1,Mild
+810d3779abd9,C:\Users\kshah\Downloads\archive\colored_images\Severe\810d3779abd9.png,3,Severe
+c3b15bf9b4bc,C:\Users\kshah\Downloads\archive\colored_images\No_DR\c3b15bf9b4bc.png,0,No DR
+956765d5f46d,C:\Users\kshah\Downloads\archive\colored_images\No_DR\956765d5f46d.png,0,No DR
+a9d0c900b6a9,C:\Users\kshah\Downloads\archive\colored_images\Moderate\a9d0c900b6a9.png,2,Moderate
+18b99159a14f,C:\Users\kshah\Downloads\archive\colored_images\No_DR\18b99159a14f.png,0,No DR
+9c14ce27cbfc,C:\Users\kshah\Downloads\archive\colored_images\No_DR\9c14ce27cbfc.png,0,No DR
+a2b995b81692,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a2b995b81692.png,0,No DR
+ee74c3b177e0,C:\Users\kshah\Downloads\archive\colored_images\Moderate\ee74c3b177e0.png,2,Moderate
+de50dfa745f8,C:\Users\kshah\Downloads\archive\colored_images\Moderate\de50dfa745f8.png,2,Moderate
+0dc031c94225,C:\Users\kshah\Downloads\archive\colored_images\Mild\0dc031c94225.png,1,Mild
+465c618f7b23,C:\Users\kshah\Downloads\archive\colored_images\Moderate\465c618f7b23.png,2,Moderate
+905cc86bf100,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\905cc86bf100.png,4,Proliferative DR
+535682537302,C:\Users\kshah\Downloads\archive\colored_images\No_DR\535682537302.png,0,No DR
+7f43becd3e83,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7f43becd3e83.png,0,No DR
+7269a1d84a57,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7269a1d84a57.png,0,No DR
+4ec7796df40e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4ec7796df40e.png,0,No DR
+89fc080f7e83,C:\Users\kshah\Downloads\archive\colored_images\Moderate\89fc080f7e83.png,2,Moderate
+cc839823755b,C:\Users\kshah\Downloads\archive\colored_images\Moderate\cc839823755b.png,2,Moderate
+61f403fdb434,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\61f403fdb434.png,4,Proliferative DR
+6110ecb3bb1c,C:\Users\kshah\Downloads\archive\colored_images\No_DR\6110ecb3bb1c.png,0,No DR
+ad12cde115ab,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ad12cde115ab.png,0,No DR
+5a0fe0ee4301,C:\Users\kshah\Downloads\archive\colored_images\No_DR\5a0fe0ee4301.png,0,No DR
+f72ef9ceeaa8,C:\Users\kshah\Downloads\archive\colored_images\Mild\f72ef9ceeaa8.png,1,Mild
+d6e26fe51dce,C:\Users\kshah\Downloads\archive\colored_images\Mild\d6e26fe51dce.png,1,Mild
+9ed666e982cd,C:\Users\kshah\Downloads\archive\colored_images\Mild\9ed666e982cd.png,1,Mild
+6298468d7d75,C:\Users\kshah\Downloads\archive\colored_images\Mild\6298468d7d75.png,1,Mild
+b55d2ddb3e75,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\b55d2ddb3e75.png,4,Proliferative DR
+a419fcb2dfb5,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a419fcb2dfb5.png,0,No DR
+eb6b1f1c09db,C:\Users\kshah\Downloads\archive\colored_images\No_DR\eb6b1f1c09db.png,0,No DR
+e632e38fd2d4,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e632e38fd2d4.png,0,No DR
+0243404e8a00,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\0243404e8a00.png,4,Proliferative DR
+db6207e62c7b,C:\Users\kshah\Downloads\archive\colored_images\No_DR\db6207e62c7b.png,0,No DR
+f57cf3b6f48e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\f57cf3b6f48e.png,0,No DR
+1594ca6c30d3,C:\Users\kshah\Downloads\archive\colored_images\Moderate\1594ca6c30d3.png,2,Moderate
+e65a2ff90494,C:\Users\kshah\Downloads\archive\colored_images\Moderate\e65a2ff90494.png,2,Moderate
+ff03f74667df,C:\Users\kshah\Downloads\archive\colored_images\No_DR\ff03f74667df.png,0,No DR
+857230f64a2e,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\857230f64a2e.png,4,Proliferative DR
+a8263d248523,C:\Users\kshah\Downloads\archive\colored_images\No_DR\a8263d248523.png,0,No DR
+2f143453bb71,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2f143453bb71.png,0,No DR
+6c3745a222da,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\6c3745a222da.png,4,Proliferative DR
+61e301bd3c25,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\61e301bd3c25.png,4,Proliferative DR
+7831ce1d895e,C:\Users\kshah\Downloads\archive\colored_images\No_DR\7831ce1d895e.png,0,No DR
+ea588d1e5d96,C:\Users\kshah\Downloads\archive\colored_images\Moderate\ea588d1e5d96.png,2,Moderate
+e8ddfc9709ce,C:\Users\kshah\Downloads\archive\colored_images\No_DR\e8ddfc9709ce.png,0,No DR
+760b6f4c6d82,C:\Users\kshah\Downloads\archive\colored_images\Moderate\760b6f4c6d82.png,2,Moderate
+db3cd58aa315,C:\Users\kshah\Downloads\archive\colored_images\No_DR\db3cd58aa315.png,0,No DR
+25e9fd872182,C:\Users\kshah\Downloads\archive\colored_images\Mild\25e9fd872182.png,1,Mild
+b598bc9753c2,C:\Users\kshah\Downloads\archive\colored_images\No_DR\b598bc9753c2.png,0,No DR
+8dfa629ca74e,C:\Users\kshah\Downloads\archive\colored_images\Moderate\8dfa629ca74e.png,2,Moderate
+cc9270f06b65,C:\Users\kshah\Downloads\archive\colored_images\Mild\cc9270f06b65.png,1,Mild
+00f6c1be5a33,C:\Users\kshah\Downloads\archive\colored_images\No_DR\00f6c1be5a33.png,0,No DR
+75369248dba0,C:\Users\kshah\Downloads\archive\colored_images\No_DR\75369248dba0.png,0,No DR
+4beeca5cc859,C:\Users\kshah\Downloads\archive\colored_images\No_DR\4beeca5cc859.png,0,No DR
+2628305cbb29,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\2628305cbb29.png,4,Proliferative DR
+7102f29e052e,C:\Users\kshah\Downloads\archive\colored_images\Moderate\7102f29e052e.png,2,Moderate
+2cacdb0dffae,C:\Users\kshah\Downloads\archive\colored_images\No_DR\2cacdb0dffae.png,0,No DR
+9d9bfefa809c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\9d9bfefa809c.png,2,Moderate
+3c28fd846b43,C:\Users\kshah\Downloads\archive\colored_images\No_DR\3c28fd846b43.png,0,No DR
+67844c46bc61,C:\Users\kshah\Downloads\archive\colored_images\Moderate\67844c46bc61.png,2,Moderate
+9688c6ef5dc5,C:\Users\kshah\Downloads\archive\colored_images\No_DR\9688c6ef5dc5.png,0,No DR
+e0b5a982a018,C:\Users\kshah\Downloads\archive\colored_images\Severe\e0b5a982a018.png,3,Severe
+e9ff9352ccb3,C:\Users\kshah\Downloads\archive\colored_images\Mild\e9ff9352ccb3.png,1,Mild
+80ed04a84a16,C:\Users\kshah\Downloads\archive\colored_images\No_DR\80ed04a84a16.png,0,No DR
+82bb8a01935f,C:\Users\kshah\Downloads\archive\colored_images\Proliferate_DR\82bb8a01935f.png,4,Proliferative DR
+69df7ade0575,C:\Users\kshah\Downloads\archive\colored_images\Moderate\69df7ade0575.png,2,Moderate
+0182152c50de,C:\Users\kshah\Downloads\archive\colored_images\No_DR\0182152c50de.png,0,No DR
+0afdfe5f422c,C:\Users\kshah\Downloads\archive\colored_images\Moderate\0afdfe5f422c.png,2,Moderate
+75238d945315,C:\Users\kshah\Downloads\archive\colored_images\No_DR\75238d945315.png,0,No DR

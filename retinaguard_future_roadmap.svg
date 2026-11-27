@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">RetinaGuard AI: From Research Prototype to Clinical Readiness</title>
+  <desc id="description">A six-stage proposed roadmap covering multi-center data, external validation, probability calibration, clinical workflow studies, prospective evaluation, and governed deployment. This is a future plan, not a statement of current clinical readiness.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"/>
+      <stop offset="1" stop-color="#101f36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39d0c3"/>
+      <stop offset="1" stop-color="#62a8ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020817" flood-opacity=".35"/>
+    </filter>
+    <style>
+      .sans { font-family: Inter, "Segoe UI", Arial, sans-serif; }
+      .muted { fill: #aab9cf; }
+      .card { fill: #13243b; stroke: #2a405d; stroke-width: 1.5; }
+      .body { fill: #c1cde0; font-size: 19px; }
+      .label { fill: #72dfd1; font-size: 14px; font-weight: 700; letter-spacing: 2px; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#background)"/>
+  <circle cx="1435" cy="145" r="220" fill="#2878b8" opacity=".07"/>
+  <circle cx="133" cy="835" r="250" fill="#19b9aa" opacity=".055"/>
+
+  <g class="sans">
+    <text x="100" y="92" fill="#72dfd1" font-size="16" font-weight="700" letter-spacing="3">RETINAGUARD AI  /  PROPOSED ROADMAP</text>
+    <text x="100" y="157" fill="#f3f7ff" font-size="48" font-weight="750">From Research Prototype</text>
+    <text x="100" y="214" fill="#f3f7ff" font-size="48" font-weight="750">to Clinical Readiness</text>
+    <text x="102" y="258" class="muted" font-size="21">A staged path from EfficientNet-B0 + Ben Graham preprocessing toward responsible evaluation and integration.</text>
+
+    <rect x="100" y="297" width="1400" height="56" rx="14" fill="#152c45" stroke="#284461"/>
+    <circle cx="128" cy="325" r="8" fill="#f4bd62"/>
+    <text x="151" y="332" fill="#dbe6f5" font-size="17" font-weight="600">All stages below are proposed future work — the current system is a research prototype, not a clinical diagnostic device.</text>
+
+    <!-- Stage connectors -->
+    <path d="M535 481 H577" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M565 470 L579 481 L565 492" fill="none" stroke="#62cfc9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1020 481 H1062" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1050 470 L1064 481 L1050 492" fill="none" stroke="#62cfc9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1285 610 V642 H315 V665" fill="none" stroke="#365a78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M535 790 H577" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M565 779 L579 790 L565 801" fill="none" stroke="#62cfc9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1020 790 H1062" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1050 779 L1064 790 L1050 801" fill="none" stroke="#62cfc9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Stage 1 -->
+    <g filter="url(#shadow)">
+      <rect x="100" y="386" width="435" height="190" rx="20" class="card"/>
+    </g>
+    <circle cx="143" cy="432" r="23" fill="#123d4c" stroke="#39d0c3" stroke-width="2"/>
+    <text x="143" y="440" text-anchor="middle" fill="#8af2e4" font-size="22" font-weight="800">1</text>
+    <text x="181" y="429" class="label">DATA FOUNDATION</text>
+    <text x="130" y="479" fill="#f0f5ff" font-size="25" font-weight="700">Multi-center dataset</text>
+    <text x="130" y="514" class="body">Collect governed images across clinics,</text>
+    <text x="130" y="541" class="body">devices and patient populations.</text>
+
+    <!-- Stage 2 -->
+    <g filter="url(#shadow)">
+      <rect x="585" y="386" width="435" height="190" rx="20" class="card"/>
+    </g>
+    <circle cx="628" cy="432" r="23" fill="#123d4c" stroke="#39d0c3" stroke-width="2"/>
+    <text x="628" y="440" text-anchor="middle" fill="#8af2e4" font-size="22" font-weight="800">2</text>
+    <text x="666" y="429" class="label">GENERALIZATION</text>
+    <text x="615" y="479" fill="#f0f5ff" font-size="25" font-weight="700">External validation</text>
+    <text x="615" y="514" class="body">Test on patient-level, unseen-center data;</text>
+    <text x="615" y="541" class="body">report results by subgroup and device.</text>
+
+    <!-- Stage 3 -->
+    <g filter="url(#shadow)">
+      <rect x="1070" y="386" width="430" height="190" rx="20" class="card"/>
+    </g>
+    <circle cx="1113" cy="432" r="23" fill="#123d4c" stroke="#39d0c3" stroke-width="2"/>
+    <text x="1113" y="440" text-anchor="middle" fill="#8af2e4" font-size="22" font-weight="800">3</text>
+    <text x="1151" y="429" class="label">PROBABILITY QUALITY</text>
+    <text x="1100" y="479" fill="#f0f5ff" font-size="25" font-weight="700">Calibrate probabilities</text>
+    <text x="1100" y="514" class="body">Use a separate calibration set; evaluate</text>
+    <text x="1100" y="541" class="body">reliability on untouched test data.</text>
+
+    <!-- Stage 4 -->
+    <g filter="url(#shadow)">
+      <rect x="100" y="695" width="435" height="190" rx="20" class="card"/>
+    </g>
+    <circle cx="143" cy="741" r="23" fill="#123d4c" stroke="#62a8ff" stroke-width="2"/>
+    <text x="143" y="749" text-anchor="middle" fill="#a8ccff" font-size="22" font-weight="800">4</text>
+    <text x="181" y="738" fill="#8dbbff" font-size="14" font-weight="700" letter-spacing="2">HUMAN-CENTERED DESIGN</text>
+    <text x="130" y="788" fill="#f0f5ff" font-size="25" font-weight="700">Workflow studies</text>
+    <text x="130" y="823" class="body">Co-design review, escalation and image</text>
+    <text x="130" y="850" class="body">handling with eye-care professionals.</text>
+
+    <!-- Stage 5 -->
+    <g filter="url(#shadow)">
+      <rect x="585" y="695" width="435" height="190" rx="20" class="card"/>
+    </g>
+    <circle cx="628" cy="741" r="23" fill="#123d4c" stroke="#62a8ff" stroke-width="2"/>
+    <text x="628" y="749" text-anchor="middle" fill="#a8ccff" font-size="22" font-weight="800">5</text>
+    <text x="666" y="738" fill="#8dbbff" font-size="14" font-weight="700" letter-spacing="2">REAL-WORLD EVIDENCE</text>
+    <text x="615" y="788" fill="#f0f5ff" font-size="25" font-weight="700">Prospective evaluation</text>
+    <text x="615" y="823" class="body">Study the complete system in its intended</text>
+    <text x="615" y="850" class="body">setting under an approved protocol.</text>
+
+    <!-- Stage 6 -->
+    <g filter="url(#shadow)">
+      <rect x="1070" y="695" width="430" height="190" rx="20" fill="#172b3b" stroke="#48a999" stroke-width="1.8"/>
+    </g>
+    <circle cx="1113" cy="741" r="23" fill="#143f3c" stroke="#71e0ae" stroke-width="2"/>
+    <text x="1113" y="749" text-anchor="middle" fill="#a4f3c8" font-size="22" font-weight="800">6</text>
+    <text x="1151" y="738" fill="#8ce2b5" font-size="14" font-weight="700" letter-spacing="2">GOVERNED DEPLOYMENT</text>
+    <text x="1100" y="788" fill="#f0f5ff" font-size="25" font-weight="700">Clinical integration</text>
+    <text x="1100" y="823" class="body">Only after required validation, approvals,</text>
+    <text x="1100" y="850" class="body">privacy controls and ongoing monitoring.</text>
+
+    <text x="100" y="944" fill="#8da1bd" font-size="16">Human review • privacy and auditability • uncertainty escalation • monitoring and rollback</text>
+    <text x="1500" y="944" text-anchor="end" fill="#8da1bd" font-size="15">RESEARCH ROADMAP  |  NOT FOR CLINICAL DECISION-MAKING</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+{
+    "status": "VALIDATED",
+    "dataset_path": "C:\\Users\\kshah\\Downloads\\archive",
+    "csv_path": "C:\\Users\\kshah\\Downloads\\archive\\train.csv",
+    "image_dir": "C:\\Users\\kshah\\Downloads\\archive\\colored_images",
+    "detected_columns": {
+        "id_col": "id_code",
+        "label_col": "diagnosis"
+    },
+    "total_csv_records": 3662,
+    "total_images_found": 7324,
+    "matched_valid_images": 3662,
+    "missing_images": 0,
+    "corrupted_images": 0,
+    "duplicate_ids": 0,
+    "invalid_labels": 0,
+    "image_dimensions": "224x224",
+    "image_formats": {
+        "PNG": 3662
+    },
+    "class_distribution_numeric": {
+        "0": 1805,
+        "1": 370,
+        "2": 999,
+        "3": 193,
+        "4": 295
+    },
+    "class_distribution_named": {
+        "No DR": 1805,
+        "Mild": 370,
+        "Moderate": 999,
+        "Severe": 193,
+        "Proliferative DR": 295
+    }
+}

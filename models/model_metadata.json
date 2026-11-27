@@ -1,0 +1,33 @@
+{
+    "model_name": "efficientnet_b0",
+    "champion_experiment": "EXP_05",
+    "experiment_name": "EfficientNet-B0 + Ben Graham + 288x288",
+    "num_classes": 5,
+    "class_mapping": {
+        "0": "No DR",
+        "1": "Mild",
+        "2": "Moderate",
+        "3": "Severe",
+        "4": "Proliferative DR"
+    },
+    "image_size": 288,
+    "use_ben_graham": true,
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "seed": 42,
+    "checkpoint_path": "models\\best_model.pth",
+    "model_version": "3.0.0_optimized",
+    "test_accuracy": 0.8512241054613936,
+    "test_macro_f1": 0.765412891104829,
+    "test_macro_roc_auc": 0.9714392810392019
+}
